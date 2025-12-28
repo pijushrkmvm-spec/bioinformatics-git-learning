@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Data files
+*.fasta
+*.fa
+*.fastq
+*.fq
+*.bam
+*.sam
+*.vcf
+
+# Results and logs
+results/
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
